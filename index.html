@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZyroCode - Generator Pijanej Czcionki</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="panel">
+    <h1><span>Zyro</span>Code</h1>
+    <p>Generator minecraftowej pijanej trzcionki</p>
+
+    <textarea id="text" placeholder="Wpisz tekst..."></textarea>
+
+    <div class="buttons">
+        <button onclick="generate()">GENERUJ</button>
+        <button onclick="copyText()">KOPIUJ</button>
+        <button onclick="clearAll()">WYCZYŚĆ</button>
+    </div>
+
+    <div class="result">
+        <div id="output"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
